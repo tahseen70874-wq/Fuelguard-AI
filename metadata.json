@@ -1,0 +1,6 @@
+{
+  "name": "FuelGuard AI",
+  "description": "Smart petrol pump management platform for fuel stock monitoring, loss detection, and AI-powered reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
